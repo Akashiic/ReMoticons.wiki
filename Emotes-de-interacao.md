@@ -10,7 +10,8 @@ carregar alguém no colo.
 3. Quem quer entrar segura **G** por 1 segundo (a tecla muda em Controles). O servidor confere a distância, se o papel
    está livre e se há espaço no lugar, e põe o jogador na posição dele.
 4. Quando todos os papéis estão ocupados, **todos começam juntos**.
-5. Qualquer um sai com **Shift**, e a interação acaba para todos. Também acaba se alguém sair do servidor, morrer, mudar
+5. Qualquer um sai com **Shift+Z** (agachar e a tecla da roda juntos), e a interação acaba para todos. Shift sozinho
+   não encerra. Também acaba se alguém sair do servidor, morrer, mudar
    de mundo, ou se ninguém entrar em 60 segundos.
 6. Enquanto espera ou está numa interação, o jogador não anda (as teclas de movimento ficam presas). O colo é a exceção
    (abaixo).
@@ -82,7 +83,7 @@ Um emote de **exatamente dois papéis** vira um **carregar**, como o player carr
 * O primeiro papel carrega; o segundo é carregado.
 * Quem entra **monta** em quem começou, como num cavalo: posição, câmera e sincronia são as do próprio Minecraft.
 * **Quem carrega anda, pula e corre** com o emote ligado (ao contrário das outras interações). Quem é carregado
-  **desce com Shift**; quem carrega para o emote com Shift. O carregado é posto no chão à frente de quem carregava.
+  **desce com Shift+Z**; quem carrega para o emote com Shift+Z (Shift sozinho não faz ninguém descer). O carregado é posto no chão à frente de quem carregava.
 * **No modelo YSM** os dois tocam as animações de colo do próprio modelo (`carryon:player` e `carryon:princess`, as do
   YSM com o Carry On), e as suas keyframes não são usadas. Os modelos que não trazem essas animações usam as do modelo
   padrão.
