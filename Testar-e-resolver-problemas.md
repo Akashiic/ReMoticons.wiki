@@ -20,7 +20,7 @@ Arquivo com problema **não derruba nada**: o emote com erro fica de fora, os ou
 6. Num emote de Loop, deixe repetir várias vezes: tem tranco na volta?
 7. Ande no meio do emote: ele para direitinho?
 8. Num emote de interação, teste com **dois jogadores de verdade**: o botão aparece, o G encaixa, as posições batem, o
-   Shift encerra para os dois.
+   Shift+Z encerra para os dois.
 
 ## O que os avisos do log querem dizer
 
