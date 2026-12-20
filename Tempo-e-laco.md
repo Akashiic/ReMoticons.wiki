@@ -18,7 +18,8 @@
 | **Loop** | repete até o jogador se mexer | dançar, pensar, chorar, qualquer coisa contínua |
 | **Hold On Last Frame** | toca uma vez e **fica na última pose** até o jogador se mexer | sentar, deitar, ajoelhar, cruzar os braços |
 
-* Em todos os casos, **andar, pular ou agachar** para o emote.
+* Em todos os casos, **andar, pular ou agachar** para o emote (ou **Shift+Z**). Num emote de interação, só o
+  **Shift+Z** encerra.
 * **Laço:** o primeiro e o último quadro precisam ser **iguais**, senão a repetição dá um tranco. Dica: copie a
   primeira chave (Ctrl+C) e cole no fim (Ctrl+V).
 * **Hold On Last Frame:** pense na animação como "a entrada" (descer para sentar, por exemplo, 0,6 s). A última pose é
